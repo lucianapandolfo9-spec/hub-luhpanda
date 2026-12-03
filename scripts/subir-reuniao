@@ -105,7 +105,7 @@ CREDENCIAIS = os.path.expanduser("~/.config/hub/credenciais")
 
 # a chave anon é pública por design (está no config.js do repo, que é servido
 # pro navegador). Fica aqui só como default pra não obrigar a repetir.
-DEFAULT_URL = "https://tscnqvuzlfagotirgjbz.supabase.co"
+DEFAULT_URL = "https://sryomnfebamtncpyfsdw.supabase.co"
 DEFAULT_ANON = (
     "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9."
     "eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRzY25xdnV6bGZhZ290aXJnamJ6Iiwicm9sZSI6"
